@@ -24,9 +24,9 @@ from pathlib import Path
 
 PLAYBOOK = """72-HOUR $500 PLAYBOOK: WHATSAPP EXAM CRASH COURSE
 Buyer: parents of Year-12 students facing December finals. Pain: private tutors are fully booked; kids need structured last-minute revision.
-Day 1: With your AI assistant build 3 x 90-min live WhatsApp sessions (voice notes + worked examples) on quadratics and trigonometry, plus worksheet PDFs, past-paper drills, Q&A group. Post in 5 parent WhatsApp groups and school Facebook groups: "Year-12 maths finals crash course — 3 live 90-min sessions, worksheets + past-paper drills, $50 a seat, pay only after session 1. 10 seats, first come first served. Reply YES to book."
-Day 2: Confirm the first 10 YES replies, keep a waitlist of 5. Send each session times + bank-transfer note.
-Day 3 morning: Run session 1 live on WhatsApp. Collect $50 a seat by bank transfer right after; any unpaid seat goes to the waitlist within 2 hours. 10 x $50 = $500. Cost $0: WhatsApp + Google Docs free; no audience needed — the parent groups are the channel."""
+Hrs 0-8: With your AI assistant build 3 x 90-min live WhatsApp sessions (voice notes + worked examples) on quadratics and trigonometry, plus worksheet PDFs, past-paper drills, Q&A group. Post in 5 parent WhatsApp + school Facebook groups: "Year-12 maths finals crash course — 3 live 90-min sessions, worksheets + past-paper drills, $50 a seat, pay only after session 1. 10 seats, first come first served. Reply YES to book."
+Hrs 24-36: Confirm the first 10 YES replies, keep a waitlist of 5. Send session times + bank-transfer note.
+Hrs 48-52: Run session 1 live on WhatsApp. Collect $50/seat by bank transfer right after; any unpaid seat goes to the waitlist within 2 hours (by hr 54, inside 72h). 10 x $50 = $500. Cost $0: WhatsApp + Google Docs free; no audience needed, parent groups are the channel."""
 
 
 def main() -> None:
